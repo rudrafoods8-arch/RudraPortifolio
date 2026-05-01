@@ -1,0 +1,110 @@
+export default function App() {
+  return (
+    <div className="bg-white text-black font-sans scroll-smooth">
+
+      {/* HERO */}
+      <section className="min-h-screen flex flex-col md:flex-row items-center justify-between px-8 py-12">
+        
+        <div className="max-w-xl">
+          <h1 className="text-6xl md:text-7xl font-extrabold leading-tight">
+            <span className="bg-yellow-400 px-3 py-1 inline-block">PORTO</span><br />
+            FOLIO<span className="text-yellow-400">.</span>
+          </h1>
+
+          <p className="mt-6 text-gray-600 text-lg">
+            Creative Visual / Image Specialist
+          </p>
+        </div>
+
+        <div className="relative mt-12 md:mt-0">
+          <div className="w-72 h-72 bg-yellow-400 rounded-2xl absolute top-6 left-6"></div>
+
+          <img
+            src="https://via.placeholder.com/300"
+            alt="profile"
+            className="w-72 h-72 object-cover grayscale rounded-full relative z-10 shadow-lg"
+          />
+        </div>
+
+      </section>
+
+      {/* ABOUT */}
+      <section className="px-8 py-16 bg-gray-50">
+        <h2 className="text-4xl font-bold mb-6">
+          Hello<span className="text-yellow-400">.</span>
+        </h2>
+
+        <p className="max-w-2xl text-gray-600 text-lg leading-relaxed">
+          I create high-quality visuals including festive creatives,
+          clean white background product images, professional model shots,
+          and engaging lifestyle content designed to attract attention
+          and deliver impact.
+        </p>
+      </section>
+
+      {/* SERVICES */}
+      <section className="px-8 py-16">
+        <h2 className="text-4xl font-bold mb-10">Services</h2>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+          {[
+            "Festive Images",
+            "White Background Products",
+            "Model Shots",
+            "Lifestyle Images",
+          ].map((item, i) => (
+            <div
+              key={i}
+              className="bg-yellow-400 p-6 rounded-2xl shadow-md text-center font-semibold hover:scale-105 transition"
+            >
+              {item}
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* SKILLS */}
+      <section className="px-8 py-16 bg-gray-50">
+        <h2 className="text-4xl font-bold mb-6">Skills</h2>
+
+        <div className="flex flex-wrap gap-4">
+          {["Design", "Editing", "Visuals", "Branding"].map((skill, i) => (
+            <span
+              key={i}
+              className="px-5 py-2 bg-black text-white rounded-full text-sm"
+            >
+              {skill}
+            </span>
+          ))}
+        </div>
+      </section>
+
+      {/* EXPERIENCE */}
+      <section className="px-8 py-16">
+        <h2 className="text-4xl font-bold mb-6">Experience</h2>
+
+        <div className="space-y-6">
+          <div>
+            <h3 className="font-semibold text-lg">Visual Designer</h3>
+            <p className="text-gray-500 text-sm">2022 - Present</p>
+          </div>
+
+          <div>
+            <h3 className="font-semibold text-lg">Content Creator</h3>
+            <p className="text-gray-500 text-sm">2020 - 2022</p>
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT */}
+      <section className="px-8 py-16 bg-gray-50 text-center">
+        <h2 className="text-4xl font-bold mb-4">Let’s Work Together</h2>
+
+        <p className="text-gray-600 text-lg">
+          your@email.com
+        </p>
+      </section>
+
+    </div>
+  );
+}
